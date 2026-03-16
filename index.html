@@ -1,0 +1,1083 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>Respire Fitness | Sangli's Premier Gym</title>
+<meta name="description" content="Respire Fitness - Sangli's largest gym floor. Weight training, cardio, zumba, personal training & more at Krishna Heights, Vijaynagar."/>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:wght@300;400;500;600;700;800&family=Barlow+Condensed:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{--g:#3BAA4E;--gl:#52C468;--gd:#2A8039;--gg:rgba(59,170,78,.35);--gf:rgba(59,170,78,.08);--w:#fff;--bd:#080C09;--bm:#0E1410;--bc:#131A14;--bc2:#181F19;--ts:#9CBFA4;--tm:#5A7D62;--br:rgba(59,170,78,.18);--fd:'Bebas Neue',sans-serif;--fc:'Barlow Condensed',sans-serif;--fb:'Barlow',sans-serif}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;overflow-x:hidden}
+body{font-family:var(--fb);background:var(--bd);color:#fff;overflow-x:hidden;line-height:1.6;-webkit-font-smoothing:antialiased}
+::-webkit-scrollbar{width:5px}::-webkit-scrollbar-track{background:var(--bd)}::-webkit-scrollbar-thumb{background:var(--gd);border-radius:3px}
+::selection{background:var(--g);color:var(--bd)}
+
+/* NAV */
+nav{position:fixed;top:0;left:0;right:0;z-index:1000;transition:all .4s ease;padding:20px 0}
+nav.scrolled{background:rgba(8,12,9,.96);backdrop-filter:blur(20px);border-bottom:1px solid rgba(59,170,78,.12);padding:12px 0}
+.nav-inner{max-width:1200px;margin:0 auto;padding:0 28px;display:flex;align-items:center;justify-content:space-between}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none}
+.logo-mark{width:42px;height:42px;border-radius:10px;background:linear-gradient(135deg,var(--g),var(--gd));display:flex;align-items:center;justify-content:center;font-family:var(--fd);font-size:1.5rem;color:var(--bd);box-shadow:0 0 20px rgba(59,170,78,.3);flex-shrink:0}
+.logo-text .name{font-family:var(--fd);font-size:1.35rem;letter-spacing:3px;color:#fff;line-height:1}
+.logo-text .sub{font-family:var(--fc);font-size:.65rem;letter-spacing:4px;color:var(--g);text-transform:uppercase}
+.nav-links{display:flex;align-items:center;gap:2px}
+.nav-links a{font-family:var(--fc);font-weight:600;font-size:.88rem;letter-spacing:2px;text-transform:uppercase;text-decoration:none;padding:8px 14px;border-radius:5px;color:rgba(255,255,255,.72);border-bottom:2px solid transparent;transition:all .25s}
+.nav-links a:hover,.nav-links a.active{color:var(--g);background:rgba(59,170,78,.08);border-bottom-color:var(--g)}
+.nav-cta{background:var(--g);color:var(--bd)!important;padding:10px 22px!important;border-radius:5px!important;border:2px solid var(--g)!important;margin-left:12px;font-weight:700!important}
+.nav-cta:hover{background:var(--gl)!important;box-shadow:0 0 24px var(--gg);transform:translateY(-2px)}
+.ham{display:none;flex-direction:column;gap:5px;background:none;border:none;cursor:pointer;padding:8px}
+.ham span{display:block;width:26px;height:2.5px;background:var(--g);border-radius:2px;transition:all .3s}
+.mob-menu{display:none;position:fixed;inset:0;z-index:999;background:rgba(8,12,9,.98);backdrop-filter:blur(24px);flex-direction:column;align-items:center;justify-content:center;gap:10px}
+.mob-menu.open{display:flex}
+.mob-menu a{font-family:var(--fd);font-size:2.8rem;letter-spacing:3px;text-decoration:none;color:#fff;transition:color .2s}
+.mob-menu a:hover{color:var(--g)}
+
+/* PROGRESS BAR */
+#prog{position:fixed;top:0;left:0;z-index:1001;height:3px;background:var(--g);width:0;transition:width .1s linear;box-shadow:0 0 10px var(--gg)}
+
+/* SECTIONS */
+.container{max-width:1200px;margin:0 auto;padding:0 28px}
+.section{padding:96px 0;position:relative}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-family:var(--fc);font-size:.8rem;font-weight:700;letter-spacing:4px;text-transform:uppercase;color:var(--g);margin-bottom:14px}
+.eyebrow::before,.eyebrow::after{content:'';width:28px;height:2px;background:var(--g);flex-shrink:0}
+.h-display{font-family:var(--fd);font-size:clamp(2.8rem,5.5vw,4.5rem);line-height:.95;letter-spacing:2px;text-transform:uppercase;color:#fff}
+.accent{color:var(--g)}
+.body-lg{font-size:1.1rem;color:var(--ts);line-height:1.85;max-width:580px}
+.green-bar{width:56px;height:3px;background:var(--g);border-radius:2px;margin:14px 0}
+.tag{display:inline-flex;align-items:center;font-family:var(--fc);font-size:.7rem;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--g);background:rgba(59,170,78,.1);border:1px solid rgba(59,170,78,.22);padding:3px 12px;border-radius:20px}
+.card{background:var(--bc);border:1px solid var(--br);border-radius:16px;padding:28px 24px;transition:all .35s ease}
+.card:hover{border-color:rgba(59,170,78,.4);background:rgba(59,170,78,.05);transform:translateY(-6px);box-shadow:0 24px 48px rgba(0,0,0,.3),0 0 24px var(--gg)}
+.btn{display:inline-flex;align-items:center;gap:10px;font-family:var(--fc);font-weight:700;font-size:1rem;letter-spacing:1.5px;text-transform:uppercase;text-decoration:none;cursor:pointer;border:none;padding:14px 34px;border-radius:5px;transition:all .35s ease;position:relative;overflow:hidden}
+.btn-p{background:var(--g);color:var(--bd);border:2px solid var(--g)}
+.btn-p:hover{background:var(--gl);box-shadow:0 0 32px var(--gg);transform:translateY(-2px)}
+.btn-o{background:transparent;color:var(--g);border:2px solid var(--g)}
+.btn-o:hover{background:var(--g);color:var(--bd);box-shadow:0 0 24px var(--gg);transform:translateY(-2px)}
+.grid-bg{background-image:linear-gradient(rgba(59,170,78,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(59,170,78,.04) 1px,transparent 1px);background-size:56px 56px}
+
+/* TICKER */
+.ticker-wrap{overflow:hidden;background:var(--g);padding:12px 0}
+.ticker-inner{display:flex;white-space:nowrap;animation:ticker 30s linear infinite}
+.ticker-item{font-family:var(--fc);font-weight:700;font-size:.88rem;letter-spacing:2px;text-transform:uppercase;color:var(--bd);padding:0 36px;flex-shrink:0}
+
+/* PAGE HERO */
+.page-hero{background:var(--bd);padding-top:120px;padding-bottom:72px;position:relative;overflow:hidden}
+.page-hero::before{content:'';position:absolute;inset:0;background-image:linear-gradient(rgba(59,170,78,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(59,170,78,.04) 1px,transparent 1px);background-size:52px 52px}
+.orb{position:absolute;border-radius:50%;pointer-events:none}
+
+/* FLOAT CTA */
+.float-cta{position:fixed;bottom:28px;right:28px;z-index:990;display:flex;flex-direction:column;align-items:flex-end;gap:10px;opacity:0;pointer-events:none;transition:opacity .3s}
+.float-cta.show{opacity:1;pointer-events:auto}
+.float-btn{width:52px;height:52px;border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 20px rgba(59,170,78,.45);transition:all .3s;text-decoration:none;font-size:1.3rem;border:none;cursor:pointer}
+.float-btn:hover{transform:scale(1.12)}
+.float-sub{display:none;flex-direction:column;gap:10px}
+.float-sub.open{display:flex}
+
+/* SCROLL REVEAL */
+.sr{opacity:0;transform:translateY(44px);transition:opacity .85s ease,transform .85s ease}
+.sr.vis{opacity:1;transform:none}
+.sr-r{opacity:0;transform:translateX(44px);transition:opacity .85s ease,transform .85s ease}
+.sr-r.vis{opacity:1;transform:none}
+.d1{transition-delay:.1s}.d2{transition-delay:.2s}.d3{transition-delay:.3s}.d4{transition-delay:.4s}.d5{transition-delay:.5s}.d6{transition-delay:.6s}
+
+/* GRAIN */
+.grain{position:fixed;inset:0;z-index:9999;pointer-events:none;opacity:.022;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+
+/* PAGES */
+.page{display:none}.page.active{display:block}
+
+@keyframes fadeUp{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:none}}
+@keyframes slideIn{from{transform:translateY(100%)}to{transform:none}}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-14px)}}
+@keyframes ticker{0%{transform:translateX(0)}100%{transform:translateX(-50%)}}
+@keyframes glow{0%,100%{box-shadow:0 0 20px rgba(59,170,78,.2)}50%{box-shadow:0 0 40px rgba(59,170,78,.5)}}
+
+/* FOOTER */
+footer{background:#050809;border-top:1px solid rgba(59,170,78,.12);padding:60px 0 28px}
+.footer-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:40px;margin-bottom:48px}
+.footer-link{display:flex;align-items:center;gap:8px;color:var(--ts);text-decoration:none;margin-bottom:10px;font-size:.92rem;transition:all .2s}
+.footer-link:hover{color:var(--g);padding-left:6px}
+.hours-box{background:rgba(59,170,78,.08);border:1px solid rgba(59,170,78,.18);border-radius:10px;padding:14px 16px;margin-top:8px}
+
+/* SERVICE CARDS */
+.svc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(255px,1fr));gap:18px}
+.svc-card{background:var(--bc);border:1px solid var(--br);border-radius:16px;padding:28px 24px;position:relative;overflow:hidden;transition:all .35s ease;cursor:default}
+.svc-card::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:var(--g);opacity:.6}
+.svc-card:hover{border-color:rgba(59,170,78,.4);background:rgba(59,170,78,.05);transform:translateY(-6px);box-shadow:0 20px 50px rgba(59,170,78,.12)}
+.svc-tag{position:absolute;top:16px;right:16px}
+.feat-item{display:flex;align-items:center;gap:10px;margin-bottom:7px}
+.feat-dot{width:6px;height:6px;border-radius:50%;background:var(--g);flex-shrink:0}
+
+/* MEMBERSHIP */
+.plan-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px;align-items:end}
+.plan-card{background:var(--bc);border:2px solid var(--br);border-radius:18px;padding:32px 24px;position:relative;overflow:hidden;transition:all .35s ease}
+.plan-card.featured{background:#0A1F12;border-color:var(--g);transform:scale(1.03);box-shadow:0 20px 60px rgba(59,170,78,.3)}
+.plan-card:not(.featured):hover{border-color:rgba(59,170,78,.4);transform:translateY(-6px);box-shadow:0 20px 40px rgba(59,170,78,.1)}
+.plan-feat{display:flex;align-items:center;gap:10px;margin-bottom:10px}
+.plan-check{width:18px;height:18px;border-radius:50%;background:rgba(59,170,78,.14);display:flex;align-items:center;justify-content:center;flex-shrink:0;font-size:.7rem;color:var(--g)}
+.featured .plan-check{background:rgba(8,12,9,.18);color:var(--bd)}
+.faq-item{background:var(--bc);border:1px solid var(--br);border-radius:12px;overflow:hidden;margin-bottom:10px;transition:border-color .3s}
+.faq-item.open{border-color:var(--g)}
+.faq-btn{width:100%;display:flex;justify-content:space-between;align-items:center;padding:18px 22px;background:none;border:none;cursor:pointer;gap:16px}
+.faq-q{font-family:var(--fc);font-size:1.05rem;font-weight:600;letter-spacing:.5px;color:#fff;text-align:left}
+.faq-icon{color:var(--g);font-size:1.4rem;flex-shrink:0;transition:transform .3s}
+.faq-item.open .faq-icon{transform:rotate(45deg)}
+.faq-ans{display:none;padding:0 22px 18px;color:var(--ts);line-height:1.7;font-size:.93rem;border-top:1px solid var(--br);padding-top:16px}
+.faq-item.open .faq-ans{display:block}
+
+/* GALLERY */
+.gal-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(275px,1fr));gap:20px}
+.gal-card{border-radius:16px;border:1px solid var(--br);overflow:hidden;cursor:pointer;transition:all .35s ease}
+.gal-card:hover{transform:scale(1.03);border-color:rgba(59,170,78,.4);box-shadow:0 20px 40px rgba(59,170,78,.15)}
+.gal-thumb{height:196px;display:flex;align-items:center;justify-content:center;font-size:5rem;position:relative}
+.gal-info{padding:18px 20px 20px}
+
+/* CONTACT */
+.contact-link{display:flex;gap:16px;padding:18px 22px;background:var(--bc);border-radius:12px;border:1px solid var(--br);text-decoration:none;transition:all .3s;margin-bottom:16px}
+.contact-link:hover{border-color:rgba(59,170,78,.4);background:rgba(59,170,78,.05);transform:translateX(6px)}
+.input-field{width:100%;background:rgba(59,170,78,.05);border:1px solid var(--br);border-radius:8px;padding:12px 14px;color:#fff;font-family:var(--fb);font-size:.95rem;outline:none;transition:border-color .2s}
+.input-field:focus{border-color:var(--g)}
+
+/* LIGHTBOX */
+#lightbox{display:none;position:fixed;inset:0;z-index:9998;background:rgba(8,12,9,.94);backdrop-filter:blur(12px);align-items:center;justify-content:center;padding:24px}
+#lightbox.show{display:flex}
+.lb-content{background:var(--bc);border-radius:22px;border:1px solid var(--br);max-width:480px;width:100%;overflow:hidden}
+
+/* STATS */
+.stats-bar{background:var(--g);padding:68px 0}
+.stats-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:36px;text-align:center}
+.stat-num{font-family:var(--fd);font-size:clamp(3rem,6vw,5.5rem);color:var(--bd);letter-spacing:2px;line-height:1}
+.stat-lbl{font-family:var(--fc);font-size:1rem;font-weight:600;letter-spacing:2px;color:rgba(8,12,9,.7);text-transform:uppercase;margin-top:6px}
+
+/* TESTI */
+.testi-card{background:var(--bc);border:2px solid transparent;border-radius:20px;padding:36px;transition:all .65s ease;position:absolute;top:0;left:0;right:0;opacity:0;transform:scale(.96) translateY(20px);pointer-events:none}
+.testi-card.active{opacity:1;transform:none;border-color:var(--g);pointer-events:auto;box-shadow:0 0 40px rgba(59,170,78,.1)}
+.testi-wrap{position:relative;max-width:720px;margin:0 auto;height:230px}
+.testi-dots{display:flex;justify-content:center;gap:10px;margin-top:16px}
+.testi-dot{width:10px;height:10px;border-radius:5px;border:none;cursor:pointer;background:rgba(59,170,78,.25);transition:all .35s ease}
+.testi-dot.active{width:28px;background:var(--g)}
+
+/* WHY */
+.why-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px}
+.why-item{display:flex;gap:18px;padding:22px;background:var(--bc);border-radius:14px;border:1px solid var(--br);transition:var(--transition)}
+.why-item:hover{border-color:rgba(59,170,78,.4);background:rgba(59,170,78,.05)}
+
+/* HERO */
+.hero{position:relative;height:100vh;min-height:700px;display:flex;align-items:center;overflow:hidden;background:var(--bd)}
+canvas{position:absolute;inset:0;width:100%;height:100%;z-index:1}
+.hero-content{position:relative;z-index:2;max-width:620px}
+.hero-word{display:block;overflow:hidden}
+.hero-word span{display:block;animation:slideIn .8s ease forwards;transform:translateY(100%)}
+.hero-panel{position:absolute;right:0;top:0;bottom:0;width:42%;z-index:1;clip-path:polygon(14% 0,100% 0,100% 100%,0% 100%);overflow:hidden;background:linear-gradient(135deg,#0E1410,#080C09)}
+.hero-icons{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;padding:44px;margin-left:12%}
+.hero-icon{width:78px;height:78px;border-radius:16px;border:1px solid rgba(59,170,78,.18);background:rgba(59,170,78,.05);display:flex;align-items:center;justify-content:center;font-size:2rem;animation:float 5.5s ease-in-out infinite}
+.hero-stats{position:absolute;bottom:0;left:0;right:0;z-index:2;background:rgba(59,170,78,.07);border-top:1px solid rgba(59,170,78,.18);backdrop-filter:blur(12px)}
+.hero-stats-grid{display:grid;grid-template-columns:repeat(4,1fr);padding:16px 0}
+.hero-stat{text-align:center;padding:8px 0;border-right:1px solid rgba(59,170,78,.12)}
+.hero-stat-val{font-family:var(--fd);font-size:1.9rem;color:var(--g);letter-spacing:2px}
+.hero-stat-lbl{font-family:var(--fc);font-size:.72rem;letter-spacing:2px;color:var(--tm);text-transform:uppercase}
+
+/* ABOUT GRID */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:center}
+.stat-cards{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+
+/* RESPONSIVE */
+@media(max-width:900px){
+  .nav-links{display:none}.ham{display:flex}
+  .about-grid{grid-template-columns:1fr}
+  .hero-panel{display:none}
+  .hero-stats-grid{grid-template-columns:repeat(2,1fr)}
+  .contact-grid{grid-template-columns:1fr!important}
+  .plan-card.featured{transform:none}
+}
+@media(max-width:600px){
+  .container{padding:0 18px}
+  .btn{padding:12px 24px;font-size:.9rem}
+  .section{padding:72px 0}
+}
+</style>
+</head>
+<body>
+
+<div class="grain"></div>
+<div id="prog"></div>
+
+<!-- NAV -->
+<nav id="navbar">
+  <div class="nav-inner">
+    <a href="#" class="logo" onclick="showPage('home')">
+      <div class="logo-mark">R</div>
+      <div class="logo-text">
+        <div class="name">RESPIRE</div>
+        <div class="sub">FITNESS · SANGLI</div>
+      </div>
+    </a>
+    <div class="nav-links">
+      <a href="#" onclick="showPage('home')" id="nav-home" class="active">Home</a>
+      <a href="#" onclick="showPage('about')" id="nav-about">About</a>
+      <a href="#" onclick="showPage('services')" id="nav-services">Services</a>
+      <a href="#" onclick="showPage('membership')" id="nav-membership">Membership</a>
+      <a href="#" onclick="showPage('gallery')" id="nav-gallery">Gallery</a>
+      <a href="#" onclick="showPage('contact')" id="nav-contact">Contact</a>
+      <a href="#" onclick="showPage('membership')" class="nav-cta">Join Now</a>
+    </div>
+    <button class="ham" id="hamBtn" onclick="toggleMob()">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- MOBILE MENU -->
+<div class="mob-menu" id="mobMenu">
+  <div style="position:absolute;top:24px;right:24px;font-family:var(--fd);font-size:1.2rem;letter-spacing:3px;color:var(--g)">RESPIRE</div>
+  <a href="#" onclick="showPage('home');closeMob()">Home</a>
+  <a href="#" onclick="showPage('about');closeMob()">About</a>
+  <a href="#" onclick="showPage('services');closeMob()">Services</a>
+  <a href="#" onclick="showPage('membership');closeMob()">Membership</a>
+  <a href="#" onclick="showPage('gallery');closeMob()">Gallery</a>
+  <a href="#" onclick="showPage('contact');closeMob()">Contact</a>
+  <a href="#" onclick="showPage('membership');closeMob()" class="btn btn-p" style="margin-top:16px">Join Respire Today</a>
+  <div style="margin-top:20px;color:var(--tm);font-family:var(--fc);font-size:.9rem;letter-spacing:2px">📞 +91 86054 88777</div>
+</div>
+
+<!-- FLOAT CTA -->
+<div class="float-cta" id="floatCta">
+  <div class="float-sub" id="floatSub">
+    <a href="tel:+918605488777" class="float-btn" style="background:var(--g)" title="Call">📞</a>
+    <a href="https://wa.me/918605488777" target="_blank" class="float-btn" style="background:#25D366" title="WhatsApp">💬</a>
+  </div>
+  <button class="float-btn" style="background:var(--g)" onclick="toggleFloat()" id="floatToggle">⚡</button>
+</div>
+
+<!-- ════════════════ HOME PAGE ════════════════ -->
+<div class="page active" id="page-home">
+
+  <!-- HERO -->
+  <section class="hero">
+    <canvas id="heroCanvas"></canvas>
+    <div style="position:absolute;inset:0;z-index:0;overflow:hidden;pointer-events:none">
+      <div style="position:absolute;width:700px;height:700px;border-radius:50%;background:radial-gradient(circle,rgba(59,170,78,.13) 0%,transparent 70%);top:8%;left:-12%;animation:float 9s ease-in-out infinite"></div>
+      <div style="position:absolute;width:500px;height:500px;border-radius:50%;background:radial-gradient(circle,rgba(59,170,78,.08) 0%,transparent 70%);bottom:10%;right:-8%;animation:float 11s ease-in-out infinite reverse"></div>
+    </div>
+    <div style="position:absolute;inset:0;z-index:0" class="grid-bg"></div>
+    <div class="hero-panel">
+      <div style="width:100%;height:100%;background:repeating-linear-gradient(45deg,rgba(59,170,78,.03) 0px,rgba(59,170,78,.03) 1px,transparent 1px,transparent 22px);display:flex;align-items:center;justify-content:center">
+        <div class="hero-icons">
+          <div class="hero-icon" style="animation-delay:0s">🏋️</div>
+          <div class="hero-icon" style="animation-delay:.28s">🏃</div>
+          <div class="hero-icon" style="animation-delay:.56s">💪</div>
+          <div class="hero-icon" style="animation-delay:.84s">🥗</div>
+          <div class="hero-icon" style="animation-delay:1.12s">⚡</div>
+          <div class="hero-icon" style="animation-delay:1.4s">♨️</div>
+          <div class="hero-icon" style="animation-delay:1.68s">🧘</div>
+          <div class="hero-icon" style="animation-delay:1.96s">💃</div>
+          <div class="hero-icon" style="animation-delay:2.24s">🩺</div>
+        </div>
+      </div>
+    </div>
+    <div class="container" style="position:relative;z-index:2">
+      <div class="hero-content">
+        <div class="eyebrow" style="animation:fadeUp .7s ease .2s forwards;opacity:0">Sangli's #1 Gym · Krishna Heights</div>
+        <h1 style="font-family:var(--fd);font-size:clamp(3.2rem,9vw,7.5rem);line-height:.9;letter-spacing:2px;text-transform:uppercase;color:#fff;margin-top:16px;margin-bottom:16px">
+          <span class="hero-word"><span style="animation-delay:.3s">WHERE</span></span>
+          <span class="hero-word"><span style="color:var(--g);animation-delay:.48s">BODIES</span></span>
+          <span class="hero-word"><span style="animation-delay:.66s">ARE</span></span>
+          <span class="hero-word"><span style="animation-delay:.84s">WORSHIPPED</span></span>
+        </h1>
+        <p style="color:var(--ts);font-size:1.1rem;line-height:1.85;max-width:460px;animation:fadeUp 1s ease 1.1s forwards;opacity:0">Sangli's largest gym floor. State-of-the-art equipment, certified trainers, and an environment built for transformation — 13+ years of excellence at Vijaynagar.</p>
+        <div style="display:flex;gap:16px;flex-wrap:wrap;margin-top:32px;animation:fadeUp 1s ease 1.3s forwards;opacity:0">
+          <a href="#" onclick="showPage('membership')" class="btn btn-p"><span>Start Your Journey</span><span>→</span></a>
+          <a href="#" onclick="showPage('about')" class="btn btn-o"><span>Explore More</span></a>
+        </div>
+      </div>
+    </div>
+    <div class="hero-stats">
+      <div class="container">
+        <div class="hero-stats-grid">
+          <div class="hero-stat"><div class="hero-stat-val">13+</div><div class="hero-stat-lbl">Years in Business</div></div>
+          <div class="hero-stat"><div class="hero-stat-val">4.2★</div><div class="hero-stat-lbl">Google Rating</div></div>
+          <div class="hero-stat"><div class="hero-stat-val">243+</div><div class="hero-stat-lbl">Reviews</div></div>
+          <div class="hero-stat"><div class="hero-stat-val">5AM</div><div class="hero-stat-lbl">Opens Daily</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TICKER -->
+  <div class="ticker-wrap">
+    <div class="ticker-inner">
+      <span class="ticker-item">Weight Training</span><span class="ticker-item">✦</span>
+      <span class="ticker-item">Cardio Zone</span><span class="ticker-item">✦</span>
+      <span class="ticker-item">Zumba Classes</span><span class="ticker-item">✦</span>
+      <span class="ticker-item">Personal Training</span><span class="ticker-item">✦</span>
+      <span class="ticker-item">Nutrition Counseling</span><span class="ticker-item">✦</span>
+      <span class="ticker-item">Steam Bath</span><span class="ticker-item">✦</span>
+      <span class="ticker-item">Physiotherapy</span><span class="ticker-item">✦</span>
+      <span class="ticker-item">Aerobics</span><span class="ticker-item">✦</span>
+      <span class="ticker-item">13+ Years</span><span class="ticker-item">✦</span>
+      <span class="ticker-item">Sangli's Best</span><span class="ticker-item">✦</span>
+      <!-- repeat -->
+      <span class="ticker-item">Weight Training</span><span class="ticker-item">✦</span>
+      <span class="ticker-item">Cardio Zone</span><span class="ticker-item">✦</span>
+      <span class="ticker-item">Zumba Classes</span><span class="ticker-item">✦</span>
+      <span class="ticker-item">Personal Training</span><span class="ticker-item">✦</span>
+      <span class="ticker-item">Nutrition Counseling</span><span class="ticker-item">✦</span>
+      <span class="ticker-item">Steam Bath</span><span class="ticker-item">✦</span>
+      <span class="ticker-item">Physiotherapy</span><span class="ticker-item">✦</span>
+      <span class="ticker-item">Aerobics</span><span class="ticker-item">✦</span>
+      <span class="ticker-item">13+ Years</span><span class="ticker-item">✦</span>
+      <span class="ticker-item">Sangli's Best</span><span class="ticker-item">✦</span>
+    </div>
+  </div>
+
+  <!-- ABOUT STRIP -->
+  <section class="section" style="background:var(--bm)">
+    <div class="container">
+      <div class="about-grid">
+        <div>
+          <div class="eyebrow sr">About Respire</div>
+          <h2 class="h-display sr d1">SANGLI'S<br/><span class="accent">LARGEST</span><br/>GYM FLOOR</h2>
+          <div class="green-bar sr d2"></div>
+          <p class="body-lg sr d2">Founded 13+ years ago by <strong style="color:#fff">Shantanu Mahabal</strong>, Respire Fitness has become the undisputed premier fitness destination in Sangli. Managed by <strong style="color:#fff">Siddharth Magdum</strong> and a team of expert trainers.</p>
+          <p class="body-lg sr d3" style="margin-top:12px">Located at Krishna Heights, 3rd Floor, Vijaynagar — fully air-conditioned, largest gym floor in the city, and equipped with everything you need to build the body you want.</p>
+          <div style="display:flex;gap:16px;margin-top:28px">
+            <a href="#" onclick="showPage('about')" class="btn btn-p sr d4"><span>Our Story</span></a>
+            <a href="tel:+918605488777" class="btn btn-o sr d5"><span>📞 Call Us</span></a>
+          </div>
+        </div>
+        <div class="sr-r stat-cards">
+          <div class="card" style="text-align:center"><div style="font-size:2rem;margin-bottom:10px">🏆</div><div style="font-family:var(--fd);font-size:2.6rem;color:var(--g);letter-spacing:2px">13+</div><div style="font-family:var(--fc);font-size:.78rem;letter-spacing:2px;color:var(--ts);text-transform:uppercase;margin-top:6px">Years Experience</div></div>
+          <div class="card" style="text-align:center"><div style="font-size:2rem;margin-bottom:10px">💪</div><div style="font-family:var(--fd);font-size:2.6rem;color:var(--g);letter-spacing:2px">1000+</div><div style="font-family:var(--fc);font-size:.78rem;letter-spacing:2px;color:var(--ts);text-transform:uppercase;margin-top:6px">Happy Members</div></div>
+          <div class="card" style="text-align:center"><div style="font-size:2rem;margin-bottom:10px">🎓</div><div style="font-family:var(--fd);font-size:2.6rem;color:var(--g);letter-spacing:2px">8+</div><div style="font-family:var(--fc);font-size:.78rem;letter-spacing:2px;color:var(--ts);text-transform:uppercase;margin-top:6px">Expert Trainers</div></div>
+          <div class="card" style="text-align:center"><div style="font-size:2rem;margin-bottom:10px">⭐</div><div style="font-family:var(--fd);font-size:2.6rem;color:var(--g);letter-spacing:2px">4.2★</div><div style="font-family:var(--fc);font-size:.78rem;letter-spacing:2px;color:var(--ts);text-transform:uppercase;margin-top:6px">Avg Rating</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES PREVIEW -->
+  <section class="section" style="background:var(--bd)" id="svcs-preview">
+    <div class="container">
+      <div style="text-align:center;margin-bottom:56px">
+        <div class="eyebrow sr" style="justify-content:center">What We Offer</div>
+        <h2 class="h-display sr d1" style="text-align:center">WORLD-CLASS <span class="accent">SERVICES</span></h2>
+        <p class="body-lg sr d2" style="margin:14px auto 0;text-align:center">Comprehensive fitness programs designed to transform your body and mind.</p>
+      </div>
+      <div class="svc-grid" id="homeServices"></div>
+      <div style="text-align:center;margin-top:44px"><a href="#" onclick="showPage('services')" class="btn btn-o sr">View All Services →</a></div>
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <div class="stats-bar">
+    <div class="container">
+      <div class="stats-grid">
+        <div><div class="stat-num" data-target="13" data-suffix="+">0+</div><div class="stat-lbl">Years of Excellence</div></div>
+        <div><div class="stat-num" data-target="1000" data-suffix="+">0+</div><div class="stat-lbl">Members Transformed</div></div>
+        <div><div class="stat-num" data-target="243" data-suffix="+">0+</div><div class="stat-lbl">Happy Reviews</div></div>
+        <div><div class="stat-num" data-target="8" data-suffix="+">0+</div><div class="stat-lbl">Certified Trainers</div></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- WHY -->
+  <section class="section" style="background:var(--bm)" id="why-section">
+    <div class="container">
+      <div style="text-align:center;margin-bottom:56px">
+        <div class="eyebrow sr" style="justify-content:center">Why Choose Us</div>
+        <h2 class="h-display sr d1" style="text-align:center">THE <span class="accent">RESPIRE</span><br/>DIFFERENCE</h2>
+      </div>
+      <div class="why-grid" id="whyGrid"></div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="section" style="background:var(--bd)">
+    <div class="container">
+      <div style="text-align:center;margin-bottom:48px">
+        <div class="eyebrow sr" style="justify-content:center">Members Say</div>
+        <h2 class="h-display sr d1" style="text-align:center">REAL <span class="accent">RESULTS</span>,<br/>REAL STORIES</h2>
+      </div>
+      <div class="testi-wrap" id="testiWrap"></div>
+      <div class="testi-dots" id="testiDots"></div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section style="background:var(--bd);padding:80px 0;position:relative;overflow:hidden">
+    <div style="position:absolute;inset:0;background:radial-gradient(ellipse at 50% 50%,rgba(59,170,78,.1) 0%,transparent 70%)"></div>
+    <div style="position:absolute;top:0;left:0;right:0;height:1px;background:linear-gradient(90deg,transparent,rgba(59,170,78,.3),transparent)"></div>
+    <div class="container" style="position:relative;text-align:center">
+      <div class="eyebrow sr" style="justify-content:center">Ready to Begin?</div>
+      <h2 class="h-display sr d1" style="text-align:center;margin-bottom:16px">READY TO <span class="accent">TRANSFORM</span>?</h2>
+      <p class="body-lg sr d2" style="text-align:center;margin:0 auto 36px">Join Sangli's most equipped gym. Walk in to Krishna Heights, 3rd Floor, Vijaynagar!</p>
+      <div class="sr d3" style="display:flex;gap:16px;justify-content:center;flex-wrap:wrap">
+        <a href="#" onclick="showPage('membership')" class="btn btn-p"><span>View Membership Plans</span></a>
+        <a href="#" onclick="showPage('contact')" class="btn btn-o"><span>Get In Touch</span></a>
+      </div>
+      <div class="sr d4" style="margin-top:36px;display:flex;gap:32px;justify-content:center;flex-wrap:wrap">
+        <a href="tel:+918605488777" style="color:var(--ts);text-decoration:none;font-family:var(--fc);font-size:1rem;letter-spacing:1px">📞 +91 86054 88777</a>
+        <span style="color:var(--tm);font-family:var(--fc);font-size:1rem;letter-spacing:1px">⏰ Mon–Sat: 5 AM – 10 PM</span>
+        <span style="color:var(--tm);font-family:var(--fc);font-size:1rem;letter-spacing:1px">📍 Vijaynagar, Sangli</span>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ════════════════ ABOUT PAGE ════════════════ -->
+<div class="page" id="page-about">
+  <section class="page-hero">
+    <div class="orb" style="width:500px;height:500px;top:10%;right:-8%;background:radial-gradient(circle,rgba(59,170,78,.1) 0%,transparent 70%)"></div>
+    <div class="container" style="position:relative;z-index:1">
+      <div class="eyebrow" style="animation:fadeUp .6s ease forwards">Our Story</div>
+      <h1 class="h-display" style="font-size:clamp(3rem,7vw,6rem);margin-top:8px;animation:fadeUp .8s ease .2s forwards;opacity:0">ABOUT <span class="accent">RESPIRE</span><br/>FITNESS</h1>
+      <p class="body-lg" style="margin-top:18px;animation:fadeUp .8s ease .4s forwards;opacity:0">Over 13 years of transforming lives. Sangli's premier fitness destination — where dedication meets excellence.</p>
+    </div>
+  </section>
+  <section class="section" style="background:var(--bm)">
+    <div class="container">
+      <div class="about-grid">
+        <div>
+          <div class="eyebrow sr">The Beginning</div>
+          <h2 class="h-display sr d1">BUILT ON<br/><span class="accent">PASSION</span></h2>
+          <div class="green-bar sr d2"></div>
+          <p class="body-lg sr d2">Respire Fitness was founded with one simple vision: to create Sangli's most complete fitness experience. What started as a dream has evolved into a 13-year legacy.</p>
+          <p class="body-lg sr d3" style="margin-top:12px">Owned by <strong style="color:#fff">Shantanu Mahabal</strong> and managed by <strong style="color:#fff">Siddharth Magdum</strong> and his dedicated team — consistently rated the best gym in Sangli-Miraj.</p>
+          <p class="body-lg sr d4" style="margin-top:12px">Located at Krishna Heights, 3rd Floor, Vijaynagar on Sangli-Miraj Road — Sangli's largest gym floor, fully air-conditioned.</p>
+        </div>
+        <div class="sr-r">
+          <div style="position:relative">
+            <div class="card" style="padding:36px">
+              <div style="font-family:var(--fd);font-size:5rem;color:var(--g);opacity:.12;line-height:1;position:absolute;top:16px;left:22px">"</div>
+              <p style="font-family:var(--fc);font-size:1.5rem;font-weight:600;color:#fff;line-height:1.45;position:relative;z-index:1">"The place with the largest gym floor in Sangli. Where bodies are worshipped."</p>
+              <div style="width:48px;height:3px;background:var(--g);margin:18px 0"></div>
+              <div style="font-family:var(--fc);font-size:.88rem;letter-spacing:2px;color:var(--g);text-transform:uppercase">— Respire Fitness, Sangli</div>
+            </div>
+            <div style="position:absolute;bottom:-20px;right:-20px;background:var(--g);border-radius:14px;padding:14px 22px;box-shadow:0 10px 30px rgba(59,170,78,.35)">
+              <div style="font-family:var(--fd);font-size:2rem;color:var(--bd)">4.2★</div>
+              <div style="font-family:var(--fc);font-size:.72rem;color:rgba(8,12,9,.7);letter-spacing:2px;text-transform:uppercase">Top Rated</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="section" style="background:var(--bd)">
+    <div class="container">
+      <div style="text-align:center;margin-bottom:52px">
+        <div class="eyebrow sr" style="justify-content:center">Leadership</div>
+        <h2 class="h-display sr d1" style="text-align:center">THE TEAM<br/><span class="accent">BEHIND THE GYM</span></h2>
+      </div>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px">
+        <div class="card sr" style="text-align:center;transition-delay:.0s"><div style="width:88px;height:88px;border-radius:50%;background:rgba(59,170,78,.1);border:2px solid rgba(59,170,78,.3);display:flex;align-items:center;justify-content:center;font-size:2.4rem;margin:0 auto 18px">👨‍💼</div><h3 style="font-family:var(--fc);font-size:1.3rem;font-weight:700;letter-spacing:1px;color:#fff;margin-bottom:6px">Shantanu Mahabal</h3><div class="tag" style="margin-bottom:14px">Owner & Founder</div><p style="color:var(--ts);font-size:.92rem;line-height:1.7">The visionary behind Respire Fitness. Built Sangli's most equipped gym from the ground up over 13+ years.</p></div>
+        <div class="card sr d2" style="text-align:center"><div style="width:88px;height:88px;border-radius:50%;background:rgba(59,170,78,.1);border:2px solid rgba(59,170,78,.3);display:flex;align-items:center;justify-content:center;font-size:2.4rem;margin:0 auto 18px">💪</div><h3 style="font-family:var(--fc);font-size:1.3rem;font-weight:700;letter-spacing:1px;color:#fff;margin-bottom:6px">Siddharth Magdum</h3><div class="tag" style="margin-bottom:14px">General Manager</div><p style="color:var(--ts);font-size:.92rem;line-height:1.7">Leads day-to-day operations and the trainer team, ensuring every member receives the highest quality experience.</p></div>
+        <div class="card sr d3" style="text-align:center"><div style="width:88px;height:88px;border-radius:50%;background:rgba(59,170,78,.1);border:2px solid rgba(59,170,78,.3);display:flex;align-items:center;justify-content:center;font-size:2.4rem;margin:0 auto 18px">🏋️</div><h3 style="font-family:var(--fc);font-size:1.3rem;font-weight:700;letter-spacing:1px;color:#fff;margin-bottom:6px">Expert Trainer Team</h3><div class="tag" style="margin-bottom:14px">Certified Fitness Trainers</div><p style="color:var(--ts);font-size:.92rem;line-height:1.7">Certified, experienced trainers dedicated to understanding your goals and pushing you safely toward real results.</p></div>
+      </div>
+    </div>
+  </section>
+  <section class="section" style="background:var(--bm)">
+    <div class="container">
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start">
+        <div>
+          <div class="eyebrow sr">Find Us</div>
+          <h2 class="h-display sr d1">VISIT US <span class="accent">TODAY</span></h2>
+          <div class="green-bar sr d2"></div>
+          <a href="https://maps.google.com/?q=Respire+Fitness+Sangli" target="_blank" class="contact-link sr d2"><div style="font-size:1.8rem;flex-shrink:0">📍</div><div><div style="font-family:var(--fc);font-size:.75rem;letter-spacing:2px;color:var(--g);text-transform:uppercase;margin-bottom:6px">Address</div><div style="color:#fff;font-size:.92rem;line-height:1.6">Krishna Heights, 3rd Floor<br>Sangli-Miraj Road, Vijaynagar<br>Sangli, Maharashtra 416415<br>(Opposite KFC | Near Orang Theatre)</div></div></a>
+          <a href="tel:+918605488777" class="contact-link sr d3"><div style="font-size:1.8rem;flex-shrink:0">📞</div><div><div style="font-family:var(--fc);font-size:.75rem;letter-spacing:2px;color:var(--g);text-transform:uppercase;margin-bottom:6px">Phone</div><div style="color:#fff;font-size:.92rem">+91 86054 88777</div></div></a>
+          <div class="contact-link sr d4" style="cursor:default"><div style="font-size:1.8rem;flex-shrink:0">⏰</div><div><div style="font-family:var(--fc);font-size:.75rem;letter-spacing:2px;color:var(--g);text-transform:uppercase;margin-bottom:6px">Hours</div><div style="color:#fff;font-size:.92rem">Mon–Sat: 5:00 AM – 10:00 PM<br>Sunday: 6:00 AM – 12:00 PM</div></div></div>
+        </div>
+        <div class="sr-r" style="background:var(--bc);border-radius:20px;border:1px solid var(--br);overflow:hidden;height:420px;display:flex;align-items:center;justify-content:center">
+          <div style="text-align:center;padding:40px">
+            <div style="font-size:4rem;margin-bottom:16px">🗺️</div>
+            <h3 style="font-family:var(--fc);font-size:1.4rem;color:#fff;margin-bottom:12px">Krishna Heights, Vijaynagar</h3>
+            <p style="color:var(--ts);margin-bottom:24px">3rd Floor, Sangli-Miraj Road<br>Opposite KFC | Near Orang Theatre</p>
+            <a href="https://maps.google.com/?q=Respire+Fitness+Sangli" target="_blank" class="btn btn-p" style="display:inline-flex"><span>Open in Maps</span></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ════════════════ SERVICES PAGE ════════════════ -->
+<div class="page" id="page-services">
+  <section class="page-hero">
+    <div class="orb" style="width:600px;height:600px;bottom:-15%;left:-8%;background:radial-gradient(circle,rgba(59,170,78,.1) 0%,transparent 70%)"></div>
+    <div class="container" style="position:relative;z-index:1">
+      <div class="eyebrow" style="animation:fadeUp .6s ease forwards">What We Offer</div>
+      <h1 class="h-display" style="font-size:clamp(3rem,7vw,6rem);margin-top:8px;animation:fadeUp .8s ease .2s forwards;opacity:0">COMPLETE <span class="accent">FITNESS</span><br/>SERVICES</h1>
+      <p class="body-lg" style="margin-top:18px;animation:fadeUp .8s ease .4s forwards;opacity:0">Everything you need under one roof — Sangli's most comprehensive fitness centre.</p>
+    </div>
+  </section>
+  <section class="section" style="background:var(--bd)">
+    <div class="container">
+      <div class="svc-grid" id="allServices"></div>
+    </div>
+  </section>
+  <section style="background:var(--g);padding:76px 0">
+    <div class="container" style="text-align:center">
+      <h2 style="font-family:var(--fd);font-size:clamp(2.5rem,5vw,4rem);color:var(--bd);letter-spacing:2px;text-transform:uppercase;margin-bottom:18px">READY TO GET STARTED?</h2>
+      <p style="color:rgba(8,12,9,.75);font-size:1.1rem;max-width:500px;margin:0 auto 32px;line-height:1.7">Choose a membership plan that fits your goals and start your transformation today.</p>
+      <div style="display:flex;gap:16px;justify-content:center;flex-wrap:wrap">
+        <a href="#" onclick="showPage('membership')" style="background:var(--bd);color:var(--g);padding:14px 36px;border-radius:5px;font-family:var(--fc);font-weight:700;font-size:1rem;letter-spacing:2px;text-transform:uppercase;text-decoration:none;border:2px solid var(--bd)">View Plans</a>
+        <a href="#" onclick="showPage('contact')" style="background:transparent;color:var(--bd);padding:14px 36px;border-radius:5px;font-family:var(--fc);font-weight:700;font-size:1rem;letter-spacing:2px;text-transform:uppercase;text-decoration:none;border:2px solid var(--bd)">Contact Us</a>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ════════════════ MEMBERSHIP PAGE ════════════════ -->
+<div class="page" id="page-membership">
+  <section class="page-hero">
+    <div class="orb" style="width:500px;height:500px;top:5%;right:8%;background:radial-gradient(circle,rgba(59,170,78,.12) 0%,transparent 70%)"></div>
+    <div class="container" style="position:relative;z-index:1;text-align:center">
+      <div class="eyebrow" style="justify-content:center;animation:fadeUp .6s ease forwards">Pricing</div>
+      <h1 class="h-display" style="font-size:clamp(3rem,7vw,6rem);margin-top:8px;text-align:center;animation:fadeUp .8s ease .2s forwards;opacity:0">MEMBERSHIP <span class="accent">PLANS</span></h1>
+      <p class="body-lg" style="margin:18px auto 0;text-align:center;animation:fadeUp .8s ease .4s forwards;opacity:0">Invest in yourself. Choose the plan that matches your goals.</p>
+    </div>
+  </section>
+  <section class="section" style="background:var(--bd);padding-top:20px">
+    <div class="container">
+      <div class="plan-grid" id="planGrid"></div>
+      <p style="text-align:center;color:var(--tm);font-size:.83rem;margin-top:24px">* Prices approximate. Call +91 86054 88777 for current rates & student discounts.</p>
+    </div>
+  </section>
+  <section class="section" style="background:var(--bm)">
+    <div class="container">
+      <div style="text-align:center;margin-bottom:44px">
+        <div class="eyebrow sr" style="justify-content:center">Extras</div>
+        <h2 class="h-display sr d1" style="text-align:center">ADD-ON <span class="accent">SERVICES</span></h2>
+      </div>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px">
+        <div class="card sr" style="text-align:center"><h3 style="font-family:var(--fc);font-size:1.2rem;font-weight:700;letter-spacing:1px;color:#fff;margin-bottom:10px">Personal Training</h3><div style="font-family:var(--fd);font-size:1.6rem;color:var(--g);letter-spacing:1px;margin-bottom:10px">₹500/session</div><p style="color:var(--ts);font-size:.9rem">1-on-1 with certified trainer</p></div>
+        <div class="card sr d2" style="text-align:center"><h3 style="font-family:var(--fc);font-size:1.2rem;font-weight:700;letter-spacing:1px;color:#fff;margin-bottom:10px">Zumba Classes</h3><div style="font-family:var(--fd);font-size:1.6rem;color:var(--g);letter-spacing:1px;margin-bottom:10px">₹800/month</div><p style="color:var(--ts);font-size:.9rem">Unlimited Zumba sessions</p></div>
+        <div class="card sr d3" style="text-align:center"><h3 style="font-family:var(--fc);font-size:1.2rem;font-weight:700;letter-spacing:1px;color:#fff;margin-bottom:10px">Nutrition Plan</h3><div style="font-family:var(--fd);font-size:1.6rem;color:var(--g);letter-spacing:1px;margin-bottom:10px">₹500/month</div><p style="color:var(--ts);font-size:.9rem">Custom diet plan by nutritionist</p></div>
+        <div class="card sr d4" style="text-align:center"><h3 style="font-family:var(--fc);font-size:1.2rem;font-weight:700;letter-spacing:1px;color:#fff;margin-bottom:10px">Steam Bath</h3><div style="font-family:var(--fd);font-size:1.6rem;color:var(--g);letter-spacing:1px;margin-bottom:10px">Add-on</div><p style="color:var(--ts);font-size:.9rem">Available with any plan</p></div>
+      </div>
+    </div>
+  </section>
+  <section class="section" style="background:var(--bd)">
+    <div class="container" style="max-width:800px">
+      <div style="text-align:center;margin-bottom:44px">
+        <div class="eyebrow sr" style="justify-content:center">FAQs</div>
+        <h2 class="h-display sr d1" style="text-align:center">FREQUENTLY <span class="accent">ASKED</span></h2>
+      </div>
+      <div id="faqContainer"></div>
+    </div>
+  </section>
+</div>
+
+<!-- ════════════════ GALLERY PAGE ════════════════ -->
+<div class="page" id="page-gallery">
+  <section class="page-hero">
+    <div class="orb" style="width:500px;height:500px;top:5%;right:-5%;background:radial-gradient(circle,rgba(59,170,78,.1) 0%,transparent 70%)"></div>
+    <div class="container" style="position:relative;z-index:1;text-align:center">
+      <div class="eyebrow" style="justify-content:center;animation:fadeUp .6s ease forwards">Our Facility</div>
+      <h1 class="h-display" style="font-size:clamp(3rem,7vw,6rem);margin-top:8px;text-align:center;animation:fadeUp .8s ease .2s forwards;opacity:0">INSIDE <span class="accent">RESPIRE</span></h1>
+      <p class="body-lg" style="margin:18px auto 0;text-align:center;animation:fadeUp .8s ease .4s forwards;opacity:0">Take a virtual tour of Sangli's most equipped fitness facility</p>
+    </div>
+  </section>
+  <div style="background:var(--bm);padding:22px 0;border-bottom:1px solid var(--br)">
+    <div class="container">
+      <div style="display:flex;gap:10px;flex-wrap:wrap;justify-content:center" id="galFilters"></div>
+    </div>
+  </div>
+  <section class="section" style="background:var(--bd);padding-top:56px">
+    <div class="container">
+      <div class="gal-grid" id="galGrid"></div>
+    </div>
+  </section>
+  <div id="lightbox"><div class="lb-content" id="lbContent"></div></div>
+  <section style="background:var(--bm);padding:68px 0">
+    <div class="container" style="text-align:center">
+      <h2 style="font-family:var(--fd);font-size:clamp(2rem,4vw,3.5rem);color:#fff;letter-spacing:2px;text-transform:uppercase;margin-bottom:14px">SEE MORE ON <span style="color:var(--g)">FACEBOOK</span></h2>
+      <p style="color:var(--ts);margin-bottom:26px">Follow us for updates, transformations, and announcements</p>
+      <a href="https://www.facebook.com/respirefitness/" target="_blank" class="btn btn-p"><span>facebook.com/respirefitness →</span></a>
+      <div style="margin-top:18px;display:flex;gap:24px;justify-content:center;flex-wrap:wrap">
+        <div style="color:var(--tm);font-size:.88rem">👍 7,500+ Likes</div>
+        <div style="color:var(--tm);font-size:.88rem">📍 591+ Check-ins</div>
+        <div style="color:var(--tm);font-size:.88rem">⭐ 4.2 Rating</div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ════════════════ CONTACT PAGE ════════════════ -->
+<div class="page" id="page-contact">
+  <section class="page-hero">
+    <div class="orb" style="width:500px;height:500px;bottom:-10%;left:-5%;background:radial-gradient(circle,rgba(59,170,78,.1) 0%,transparent 70%)"></div>
+    <div class="container" style="position:relative;z-index:1">
+      <div class="eyebrow" style="animation:fadeUp .6s ease forwards">Get In Touch</div>
+      <h1 class="h-display" style="font-size:clamp(3rem,7vw,6rem);margin-top:8px;animation:fadeUp .8s ease .2s forwards;opacity:0">CONTACT <span class="accent">US</span></h1>
+      <p class="body-lg" style="margin-top:18px;animation:fadeUp .8s ease .4s forwards;opacity:0">Questions about membership or services? We'd love to hear from you.</p>
+    </div>
+  </section>
+  <section class="section" style="background:var(--bd);padding-top:24px">
+    <div class="container">
+      <div class="contact-grid" style="display:grid;grid-template-columns:1fr 1.4fr;gap:56px;align-items:start">
+        <div>
+          <h2 class="sr" style="font-family:var(--fd);font-size:2rem;color:#fff;letter-spacing:2px;margin-bottom:28px">REACH US</h2>
+          <a href="https://maps.google.com/?q=Respire+Fitness+Sangli" target="_blank" class="contact-link sr"><div style="font-size:1.7rem;flex-shrink:0">📍</div><div><div style="font-family:var(--fc);font-size:.72rem;letter-spacing:3px;color:var(--g);text-transform:uppercase;margin-bottom:5px">Location</div><div style="color:#fff;font-size:.92rem;line-height:1.6">Krishna Heights, 3rd Floor<br>Sangli-Miraj Road, Vijaynagar<br>Sangli, MH 416415</div></div></a>
+          <a href="tel:+918605488777" class="contact-link sr d2"><div style="font-size:1.7rem;flex-shrink:0">📞</div><div><div style="font-family:var(--fc);font-size:.72rem;letter-spacing:3px;color:var(--g);text-transform:uppercase;margin-bottom:5px">Phone</div><div style="color:#fff;font-size:.92rem">+91 86054 88777</div></div></a>
+          <a href="mailto:info@respirefitness.in" class="contact-link sr d3"><div style="font-size:1.7rem;flex-shrink:0">✉️</div><div><div style="font-family:var(--fc);font-size:.72rem;letter-spacing:3px;color:var(--g);text-transform:uppercase;margin-bottom:5px">Email</div><div style="color:#fff;font-size:.92rem">info@respirefitness.in</div></div></a>
+          <a href="https://www.facebook.com/respirefitness/" target="_blank" class="contact-link sr d4"><div style="font-size:1.7rem;flex-shrink:0">📘</div><div><div style="font-family:var(--fc);font-size:.72rem;letter-spacing:3px;color:var(--g);text-transform:uppercase;margin-bottom:5px">Facebook</div><div style="color:#fff;font-size:.92rem">facebook.com/respirefitness</div></div></a>
+          <div style="background:rgba(59,170,78,.07);border:1px solid rgba(59,170,78,.2);border-radius:12px;padding:22px;margin-top:8px" class="sr d5">
+            <div style="font-family:var(--fc);font-size:.72rem;letter-spacing:3px;color:var(--g);text-transform:uppercase;margin-bottom:12px">⏰ Opening Hours</div>
+            <div style="display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid rgba(59,170,78,.1)"><span style="color:var(--ts);font-size:.92rem">Monday – Saturday</span><span style="color:var(--g);font-family:var(--fc);font-weight:700;font-size:.92rem">5:00 AM – 10:00 PM</span></div>
+            <div style="display:flex;justify-content:space-between;padding:10px 0"><span style="color:var(--ts);font-size:.92rem">Sunday</span><span style="color:var(--g);font-family:var(--fc);font-weight:700;font-size:.92rem">6:00 AM – 12:00 PM</span></div>
+          </div>
+        </div>
+        <div class="sr-r">
+          <div style="background:var(--bc);border-radius:22px;padding:36px;border:1px solid var(--br)" id="contactForm">
+            <h3 style="font-family:var(--fd);font-size:1.8rem;color:#fff;letter-spacing:2px;margin-bottom:26px">SEND A MESSAGE</h3>
+            <div style="display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:14px">
+              <div><label style="font-family:var(--fc);font-size:.72rem;letter-spacing:2px;color:var(--g);text-transform:uppercase;display:block;margin-bottom:7px">Full Name</label><input type="text" placeholder="Your name" class="input-field" id="c-name"></div>
+              <div><label style="font-family:var(--fc);font-size:.72rem;letter-spacing:2px;color:var(--g);text-transform:uppercase;display:block;margin-bottom:7px">Phone</label><input type="tel" placeholder="+91 XXXXX XXXXX" class="input-field" id="c-phone"></div>
+            </div>
+            <div style="margin-bottom:14px"><label style="font-family:var(--fc);font-size:.72rem;letter-spacing:2px;color:var(--g);text-transform:uppercase;display:block;margin-bottom:7px">Email</label><input type="email" placeholder="your@email.com" class="input-field" id="c-email"></div>
+            <div style="margin-bottom:14px"><label style="font-family:var(--fc);font-size:.72rem;letter-spacing:2px;color:var(--g);text-transform:uppercase;display:block;margin-bottom:7px">I'm Interested In</label>
+              <select class="input-field" style="background:var(--bd)" id="c-interest">
+                <option value="">Select a service</option>
+                <option>Membership / Joining</option><option>Personal Training</option><option>Zumba Classes</option><option>Nutrition Counseling</option><option>Weight Loss Program</option><option>Physiotherapy</option><option>General Inquiry</option>
+              </select>
+            </div>
+            <div style="margin-bottom:22px"><label style="font-family:var(--fc);font-size:.72rem;letter-spacing:2px;color:var(--g);text-transform:uppercase;display:block;margin-bottom:7px">Message</label><textarea rows="4" placeholder="Tell us about your fitness goals..." class="input-field" style="resize:vertical" id="c-msg"></textarea></div>
+            <button onclick="submitContact()" class="btn btn-p" style="width:100%;justify-content:center"><span>Send Message</span><span>→</span></button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ════════════════ FOOTER ════════════════ -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div style="display:flex;align-items:center;gap:12px;margin-bottom:18px">
+          <div style="width:42px;height:42px;border-radius:10px;background:linear-gradient(135deg,var(--g),var(--gd));display:flex;align-items:center;justify-content:center;font-family:var(--fd);font-size:1.5rem;color:var(--bd)">R</div>
+          <div><div style="font-family:var(--fd);font-size:1.3rem;letter-spacing:3px;color:#fff;line-height:1">RESPIRE</div><div style="font-family:var(--fc);font-size:.65rem;letter-spacing:4px;color:var(--g);text-transform:uppercase">FITNESS · SANGLI</div></div>
+        </div>
+        <p style="color:var(--ts);font-size:.92rem;line-height:1.8;margin-bottom:20px">Sangli's largest gym floor. Where bodies are worshipped. 13+ years of transforming lives.</p>
+        <div style="display:flex;gap:10px">
+          <a href="https://www.facebook.com/respirefitness/" target="_blank" style="width:36px;height:36px;border-radius:8px;border:1px solid rgba(59,170,78,.25);display:flex;align-items:center;justify-content:center;color:var(--ts);font-family:var(--fc);font-weight:700;text-decoration:none;font-size:.85rem;transition:all .2s" onmouseover="this.style.background='var(--g)';this.style.color='var(--bd)'" onmouseout="this.style.background='transparent';this.style.color='var(--ts)'">F</a>
+          <a href="tel:+918605488777" style="width:36px;height:36px;border-radius:8px;border:1px solid rgba(59,170,78,.25);display:flex;align-items:center;justify-content:center;color:var(--ts);text-decoration:none;font-size:.85rem;transition:all .2s" onmouseover="this.style.background='var(--g)';this.style.color='var(--bd)'" onmouseout="this.style.background='transparent';this.style.color='var(--ts)'">📞</a>
+        </div>
+      </div>
+      <div>
+        <h4 style="font-family:var(--fc);font-size:.82rem;letter-spacing:3px;text-transform:uppercase;color:var(--g);margin-bottom:18px">Quick Links</h4>
+        <a href="#" onclick="showPage('home')" class="footer-link"><span style="color:var(--g);font-size:.7rem">▶</span> Home</a>
+        <a href="#" onclick="showPage('about')" class="footer-link"><span style="color:var(--g);font-size:.7rem">▶</span> About Us</a>
+        <a href="#" onclick="showPage('services')" class="footer-link"><span style="color:var(--g);font-size:.7rem">▶</span> Services</a>
+        <a href="#" onclick="showPage('membership')" class="footer-link"><span style="color:var(--g);font-size:.7rem">▶</span> Membership</a>
+        <a href="#" onclick="showPage('gallery')" class="footer-link"><span style="color:var(--g);font-size:.7rem">▶</span> Gallery</a>
+        <a href="#" onclick="showPage('contact')" class="footer-link"><span style="color:var(--g);font-size:.7rem">▶</span> Contact</a>
+      </div>
+      <div>
+        <h4 style="font-family:var(--fc);font-size:.82rem;letter-spacing:3px;text-transform:uppercase;color:var(--g);margin-bottom:18px">Our Services</h4>
+        <div style="color:var(--ts);margin-bottom:9px;font-size:.92rem;display:flex;align-items:center;gap:8px"><span style="color:var(--g);font-size:.7rem">✦</span>Weight Training</div>
+        <div style="color:var(--ts);margin-bottom:9px;font-size:.92rem;display:flex;align-items:center;gap:8px"><span style="color:var(--g);font-size:.7rem">✦</span>Cardio Zone</div>
+        <div style="color:var(--ts);margin-bottom:9px;font-size:.92rem;display:flex;align-items:center;gap:8px"><span style="color:var(--g);font-size:.7rem">✦</span>Zumba Classes</div>
+        <div style="color:var(--ts);margin-bottom:9px;font-size:.92rem;display:flex;align-items:center;gap:8px"><span style="color:var(--g);font-size:.7rem">✦</span>Personal Training</div>
+        <div style="color:var(--ts);margin-bottom:9px;font-size:.92rem;display:flex;align-items:center;gap:8px"><span style="color:var(--g);font-size:.7rem">✦</span>Nutrition Counseling</div>
+        <div style="color:var(--ts);margin-bottom:9px;font-size:.92rem;display:flex;align-items:center;gap:8px"><span style="color:var(--g);font-size:.7rem">✦</span>Steam Bath & Sauna</div>
+        <div style="color:var(--ts);margin-bottom:9px;font-size:.92rem;display:flex;align-items:center;gap:8px"><span style="color:var(--g);font-size:.7rem">✦</span>Physiotherapy</div>
+      </div>
+      <div>
+        <h4 style="font-family:var(--fc);font-size:.82rem;letter-spacing:3px;text-transform:uppercase;color:var(--g);margin-bottom:18px">Find Us</h4>
+        <div style="display:flex;gap:10px;margin-bottom:14px"><span style="flex-shrink:0;margin-top:2px">📍</span><span style="color:var(--ts);font-size:.9rem;line-height:1.6">Krishna Heights, 3rd Floor<br>Sangli-Miraj Road, Vijaynagar<br>Sangli, Maharashtra 416415</span></div>
+        <div style="display:flex;gap:10px;margin-bottom:10px"><span>📞</span><span style="color:var(--ts);font-size:.9rem">+91 86054 88777</span></div>
+        <div class="hours-box">
+          <div style="font-family:var(--fc);font-size:.75rem;letter-spacing:2px;color:var(--g);margin-bottom:6px;text-transform:uppercase">⏰ Hours</div>
+          <div style="color:var(--ts);font-size:.88rem;line-height:1.7">Mon–Sat: 5:00 AM – 10:00 PM<br>Sunday: 6:00 AM – 12:00 PM</div>
+        </div>
+      </div>
+    </div>
+    <div style="height:1px;background:linear-gradient(90deg,transparent,rgba(59,170,78,.2),transparent);margin-bottom:24px"></div>
+    <div style="display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-items:center">
+      <div style="color:var(--tm);font-size:.85rem">© 2025 Respire Fitness, Sangli. Owned by Shantanu Mahabal.</div>
+      <div style="display:flex;gap:20px">
+        <span style="color:var(--tm);font-size:.85rem;cursor:pointer" onmouseover="this.style.color='var(--g)'" onmouseout="this.style.color='var(--tm)'">Privacy Policy</span>
+        <span style="color:var(--tm);font-size:.85rem;cursor:pointer" onmouseover="this.style.color='var(--g)'" onmouseout="this.style.color='var(--tm)'">Terms & Conditions</span>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script>
+// ── DATA ──────────────────────────────────────────────────────────────────
+const SERVICES=[
+  {icon:'🏋️',t:'Weight Training',d:'Full range of free weights, barbells, dumbbells & cable machines for maximum strength gains.',tag:'STRENGTH'},
+  {icon:'🏃',t:'Cardio Zone',d:'Treadmills, bikes, ellipticals and rowing machines in a dedicated high-energy zone.',tag:'CARDIO'},
+  {icon:'🧘',t:'Aerobics Classes',d:'High-energy group aerobics sessions that burn fat and boost cardiovascular endurance.',tag:'GROUP'},
+  {icon:'💃',t:'Zumba Classes',d:'Latin-inspired dance fitness that makes working out feel like a celebration.',tag:'DANCE'},
+  {icon:'👤',t:'Personal Training',d:'1-on-1 sessions with certified trainers who design programs around your exact goals.',tag:'PERSONAL'},
+  {icon:'🥗',t:'Nutrition Counseling',d:'Personalized diet plans by qualified nutritional therapists to fuel your transformation.',tag:'WELLNESS'},
+  {icon:'⚡',t:'Weight Loss Programs',d:'Structured programs combining training, nutrition, and lifestyle coaching for results.',tag:'TRANSFORM'},
+  {icon:'💪',t:'Weight Gain Programs',d:'Mass-building protocols with hypertrophy-focused training and caloric surplus diet plans.',tag:'BULKING'},
+  {icon:'♨️',t:'Steam Bath & Sauna',d:'Premium recovery facilities to relax muscles and improve circulation post-workout.',tag:'RECOVERY'},
+  {icon:'🩺',t:'Physiotherapy',d:'Expert physiotherapist consultants to keep you injury-free and progressing safely.',tag:'HEALTH'},
+  {icon:'🔒',t:'Locker Facility',d:'Secure, clean locker facilities for both men and women for complete peace of mind.',tag:'AMENITY'},
+  {icon:'❄️',t:'Air Conditioning',d:'Train comfortably year-round in our fully air-conditioned gym — year-round comfort.',tag:'COMFORT'},
+]
+
+const TESTIMONIALS=[
+  {n:'Prashanth N.',t:'Best gym in and around Miraj and Sangli! Equipment always clean and in perfect working condition. The atmosphere is unmatched.',r:5,l:'Member Since 2022'},
+  {n:'Indrayani B.',t:'Respire Fitness is awesome! Very well-spaced for cardio, weight training and aerobics. Steam bath is a bonus. Highly recommend!',r:5,l:'Member Since 2021'},
+  {n:'Akash M.',t:'Air conditioned, great ambiance, well equipped, neat and clean, qualified staff. I will highly recommend this gym to everyone.',r:5,l:'Member Since 2023'},
+  {n:'Rohan P.',t:'Best Gym in Sangli! Largest floor area, well trained trainers and an amazing physiotherapist. Nothing else comes close.',r:5,l:'Member Since 2020'},
+  {n:'Sneha K.',t:'Great staff, great facilities, great machines and an environment that truly facilitates serious workouts. Best gym from all aspects.',r:5,l:'Member Since 2022'},
+]
+
+const WHY=[
+  {icon:'🏗️',t:"Sangli's Largest Floor",d:'Massive dedicated zones for every workout type. No crowding. Just pure focus.'},
+  {icon:'❄️',t:'Fully Air Conditioned',d:'Train comfortably year-round in our fully climate-controlled facility.'},
+  {icon:'🔒',t:'Secure Locker Rooms',d:'Modern locker facilities for both men and women. Clean. Secure. Reliable.'},
+  {icon:'🎓',t:'Certified Trainers',d:'Expert, certified coaches who push you safely and effectively toward real results.'},
+  {icon:'⏰',t:'Extended Hours',d:"Open Mon–Sat from 5 AM to 10 PM. Whether you're an early bird or night owl."},
+  {icon:'💰',t:'Affordable Memberships',d:"Premium facilities at competitive prices. World-class fitness doesn't have to cost the world."},
+]
+
+const PLANS=[
+  {n:'Monthly',p:'₹1,200',per:'/ month',tag:'STARTER',note:'Perfect for trying Respire',featured:false,feats:['Full gym floor access','Cardio zone','Locker facility','Basic trainer guidance','AC gym environment']},
+  {n:'Quarterly',p:'₹3,000',per:'/ 3 months',tag:'POPULAR',save:'Save ₹600',note:'Most popular choice',featured:true,feats:['All Monthly features','Nutrition consultation (1 session)','Weight/cardio program','Progress tracking','Group classes access','Steam bath access']},
+  {n:'Half Yearly',p:'₹5,500',per:'/ 6 months',tag:'VALUE',save:'Save ₹1,700',note:'Best value for serious members',featured:false,feats:['All Quarterly features','Nutrition plan monthly','2 PT sessions/month','Body composition analysis','Priority booking','Fitness assessment']},
+  {n:'Annual',p:'₹9,999',per:'/ year',tag:'BEST DEAL',save:'Save ₹4,400',note:'Ultimate commitment. Ultimate results.',featured:false,feats:['All Half-Yearly features','Unlimited PT sessions (4/month)','Full nutrition therapy','Physiotherapy consultation','Guest passes (2/month)','VIP member status']},
+]
+
+const GALLERY=[
+  {e:'🏋️',t:'Weight Training Floor',d:"Sangli's largest gym floor with complete weight equipment",cat:'equipment',c:'#0F1A12'},
+  {e:'🏃',t:'Cardio Zone',d:'Full range of cardio machines for intense sessions',cat:'equipment',c:'#0F1A10'},
+  {e:'💃',t:'Zumba Studio',d:'Dedicated space for high-energy dance fitness classes',cat:'classes',c:'#1A1410'},
+  {e:'♨️',t:'Steam Bath',d:'Premium steam bath and sauna for recovery',cat:'facilities',c:'#0F1614'},
+  {e:'🔒',t:'Locker Rooms',d:'Clean and secure locker facilities for all members',cat:'facilities',c:'#0F1810'},
+  {e:'❄️',t:'AC Environment',d:'Fully air-conditioned training environment',cat:'facilities',c:'#0F1612'},
+  {e:'🧘',t:'Aerobics Area',d:'Spacious studio for group fitness classes',cat:'classes',c:'#141A10'},
+  {e:'🩺',t:'Physio Corner',d:'Expert physiotherapy consultation and rehabilitation',cat:'facilities',c:'#0F1614'},
+  {e:'🥗',t:'Nutrition Desk',d:'Personalized nutrition counseling for members',cat:'wellness',c:'#141A12'},
+  {e:'👥',t:'Group Training',d:'Energetic and motivating group fitness sessions',cat:'classes',c:'#101810'},
+  {e:'💪',t:'Free Weights',d:'Extensive dumbbells and barbell section',cat:'equipment',c:'#0F1A12'},
+  {e:'🏆',t:'Members Wall',d:'Celebrating transformation milestones',cat:'community',c:'#1A1410'},
+]
+
+const FAQS=[
+  {q:'What are the gym timings?',a:'Monday to Saturday: 5:00 AM – 10:00 PM. Sunday: 6:00 AM – 12:00 PM.'},
+  {q:'Do you offer trial sessions?',a:'Yes! Visit us at Krishna Heights, 3rd Floor, Vijaynagar. Call +91 86054 88777 to enquire about trial sessions.'},
+  {q:"Are there women-only batches?",a:"Yes, we offer dedicated women's batches for weight training, Zumba, and aerobics programs."},
+  {q:'Is there parking available?',a:'Yes, parking is available near Krishna Heights. We are located opposite KFC on Sangli-Miraj Road for easy navigation.'},
+  {q:'Do you have certified trainers?',a:'All our trainers are certified fitness professionals with expertise in personal training, group fitness, and nutrition.'},
+  {q:'Can I freeze my membership?',a:'Membership freeze policies vary. Please contact us directly at +91 86054 88777 for detailed information.'},
+  {q:'Do you provide diet plans?',a:'Yes! Our qualified nutritional therapists create personalised diet plans for weight loss, muscle gain, and general wellness.'},
+]
+
+// ── INIT ─────────────────────────────────────────────────────────────────
+let activeTesti=0,testiTimer,galFilter='all',floatOpen=false
+
+function init(){
+  renderHomeServices()
+  renderAllServices()
+  renderWhy()
+  renderTestimonials()
+  renderPlans()
+  renderFAQs()
+  renderGallery()
+  initParticles()
+  initScroll()
+  initCounters()
+  startTesti()
+}
+
+// ── SERVICES ──────────────────────────────────────────────────────────────
+function svcCardHTML(s,i){
+  return `<div class="svc-card sr" style="transition-delay:${i*.07}s">
+    <span class="tag svc-tag">${s.tag}</span>
+    <div style="font-size:2.8rem;margin-bottom:16px">${s.icon}</div>
+    <h3 style="font-family:'Barlow Condensed',sans-serif;font-size:1.35rem;font-weight:700;letter-spacing:1px;color:#fff;margin-bottom:12px">${s.t}</h3>
+    <p style="color:#9CBFA4;font-size:.9rem;line-height:1.7">${s.d}</p>
+  </div>`
+}
+
+function renderHomeServices(){
+  const el=document.getElementById('homeServices')
+  if(el) el.innerHTML=SERVICES.slice(0,8).map((s,i)=>svcCardHTML(s,i)).join('')
+}
+
+function renderAllServices(){
+  const el=document.getElementById('allServices')
+  if(el) el.innerHTML=SERVICES.map((s,i)=>svcCardHTML(s,i)).join('')
+}
+
+// ── WHY ───────────────────────────────────────────────────────────────────
+function renderWhy(){
+  const el=document.getElementById('whyGrid')
+  if(!el) return
+  el.innerHTML=WHY.map((w,i)=>`
+    <div class="why-item sr" style="transition-delay:${i*.1}s">
+      <div style="font-size:2.2rem;flex-shrink:0;margin-top:2px">${w.icon}</div>
+      <div>
+        <h3 style="font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:1.1rem;letter-spacing:1px;color:#fff;margin-bottom:8px">${w.t}</h3>
+        <p style="color:#9CBFA4;font-size:.91rem;line-height:1.7">${w.d}</p>
+      </div>
+    </div>`).join('')
+}
+
+// ── TESTIMONIALS ──────────────────────────────────────────────────────────
+function renderTestimonials(){
+  const wrap=document.getElementById('testiWrap')
+  const dots=document.getElementById('testiDots')
+  if(!wrap||!dots) return
+  wrap.innerHTML=TESTIMONIALS.map((t,i)=>`
+    <div class="testi-card ${i===0?'active':''}" id="testi-${i}">
+      <div style="font-size:2rem;color:#3BAA4E;margin-bottom:14px;opacity:.35">"</div>
+      <p style="color:#fff;font-size:1.08rem;line-height:1.85;font-style:italic;margin-bottom:22px">${t.t}</p>
+      <div style="display:flex;justify-content:space-between;align-items:center">
+        <div>
+          <div style="font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:1.1rem;letter-spacing:1px;color:#fff">${t.n}</div>
+          <div style="font-family:'Barlow Condensed',sans-serif;font-size:.78rem;letter-spacing:2px;color:#3BAA4E;text-transform:uppercase">${t.l}</div>
+        </div>
+        <div style="font-size:1.1rem;letter-spacing:3px;color:#FFD700">${'★'.repeat(t.r)}</div>
+      </div>
+    </div>`).join('')
+  dots.innerHTML=TESTIMONIALS.map((_,i)=>`<button class="testi-dot ${i===0?'active':''}" onclick="goTesti(${i})"></button>`).join('')
+}
+
+function goTesti(n){
+  document.querySelectorAll('.testi-card').forEach((el,i)=>{el.classList.toggle('active',i===n)})
+  document.querySelectorAll('.testi-dot').forEach((el,i)=>{el.classList.toggle('active',i===n)})
+  activeTesti=n
+}
+
+function startTesti(){
+  clearInterval(testiTimer)
+  testiTimer=setInterval(()=>{goTesti((activeTesti+1)%TESTIMONIALS.length)},4500)
+}
+
+// ── PLANS ─────────────────────────────────────────────────────────────────
+function renderPlans(){
+  const el=document.getElementById('planGrid')
+  if(!el) return
+  el.innerHTML=PLANS.map((p,i)=>`
+    <div class="plan-card ${p.featured?'featured':''} sr" style="transition-delay:${i*.1}s">
+      ${p.save?`<div class="tag" style="position:absolute;top:16px;left:16px;${p.featured?'background:rgba(8,12,9,.2);color:var(--bd)':''}">${p.save}</div>`:''}
+      <div style="margin-top:${p.save?'28px':'0'}">
+        <div class="tag" style="margin-bottom:12px;${p.featured?'background:rgba(8,12,9,.2);color:var(--bd)':''}">${p.tag}</div>
+        <h3 style="font-family:'Bebas Neue',sans-serif;font-size:2rem;color:${p.featured?'#080C09':'#fff'};letter-spacing:2px;margin-bottom:8px">${p.n}</h3>
+        <div style="display:flex;align-items:baseline;gap:4px;margin-bottom:4px">
+          <span style="font-family:'Bebas Neue',sans-serif;font-size:3.2rem;color:${p.featured?'#080C09':'#3BAA4E'};letter-spacing:1px;line-height:1">${p.p}</span>
+          <span style="font-family:'Barlow Condensed',sans-serif;font-size:.95rem;color:${p.featured?'rgba(8,12,9,.6)':'#5A7D62'};letter-spacing:1px">${p.per}</span>
+        </div>
+        <p style="color:${p.featured?'rgba(8,12,9,.65)':'#5A7D62'};font-size:.83rem;margin-bottom:22px;font-style:italic">${p.note}</p>
+        <div style="border-top:1px solid ${p.featured?'rgba(8,12,9,.18)':'rgba(59,170,78,.18)'};padding-top:18px;margin-bottom:24px">
+          ${p.feats.map(f=>`<div class="plan-feat"><div class="plan-check">✓</div><span style="color:${p.featured?'rgba(8,12,9,.85)':'#9CBFA4'};font-size:.88rem">${f}</span></div>`).join('')}
+        </div>
+        <a href="tel:+918605488777" style="display:block;text-align:center;padding:12px;border-radius:8px;font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:.95rem;letter-spacing:2px;text-transform:uppercase;text-decoration:none;background:${p.featured?'#080C09':'transparent'};color:${p.featured?'#3BAA4E':'#3BAA4E'};border:2px solid ${p.featured?'#080C09':'#3BAA4E'}">Choose ${p.n}</a>
+      </div>
+    </div>`).join('')
+}
+
+// ── FAQs ──────────────────────────────────────────────────────────────────
+function renderFAQs(){
+  const el=document.getElementById('faqContainer')
+  if(!el) return
+  el.innerHTML=FAQS.map((f,i)=>`
+    <div class="faq-item sr" style="transition-delay:${i*.07}s" id="faq-${i}">
+      <button class="faq-btn" onclick="toggleFaq(${i})">
+        <span class="faq-q">${f.q}</span>
+        <span class="faq-icon">+</span>
+      </button>
+      <div class="faq-ans">${f.a}</div>
+    </div>`).join('')
+}
+
+function toggleFaq(i){
+  const el=document.getElementById(`faq-${i}`)
+  const isOpen=el.classList.contains('open')
+  document.querySelectorAll('.faq-item').forEach(e=>e.classList.remove('open'))
+  if(!isOpen) el.classList.add('open')
+}
+
+// ── GALLERY ───────────────────────────────────────────────────────────────
+const CATS=['all','equipment','classes','facilities','wellness','community']
+
+function renderGallery(){
+  renderGalFilters()
+  renderGalGrid()
+}
+
+function renderGalFilters(){
+  const el=document.getElementById('galFilters')
+  if(!el) return
+  el.innerHTML=CATS.map(cat=>`
+    <button onclick="setGalFilter('${cat}')" id="gf-${cat}" style="padding:8px 20px;border-radius:50px;border:1px solid;border-color:${cat===galFilter?'var(--g)':'var(--br)'};background:${cat===galFilter?'var(--g)':'transparent'};color:${cat===galFilter?'var(--bd)':'var(--ts)'};font-family:'Barlow Condensed',sans-serif;font-weight:600;font-size:.83rem;letter-spacing:2px;text-transform:uppercase;cursor:pointer;transition:all .25s">${cat}</button>`).join('')
+}
+
+function setGalFilter(cat){
+  galFilter=cat
+  renderGalFilters()
+  renderGalGrid()
+}
+
+function renderGalGrid(){
+  const el=document.getElementById('galGrid')
+  if(!el) return
+  const items=galFilter==='all'?GALLERY:GALLERY.filter(g=>g.cat===galFilter)
+  el.innerHTML=items.map((item,i)=>`
+    <div class="gal-card sr" style="transition-delay:${i*.06}s;background:${item.c}" onclick="openLightbox(${GALLERY.indexOf(item)})">
+      <div class="gal-thumb" style="background:linear-gradient(135deg,${item.c},rgba(59,170,78,.08))">
+        <div style="font-size:5rem;filter:drop-shadow(0 4px 20px rgba(59,170,78,.25))">${item.e}</div>
+        <div class="tag" style="position:absolute;top:12px;left:12px">${item.cat}</div>
+        <div style="position:absolute;top:12px;right:12px;background:rgba(8,12,9,.6);width:30px;height:30px;border-radius:7px;display:flex;align-items:center;justify-content:center;font-size:.85rem">⤢</div>
+      </div>
+      <div class="gal-info">
+        <h3 style="font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:1.1rem;letter-spacing:1px;color:#fff;margin-bottom:6px">${item.t}</h3>
+        <p style="color:#9CBFA4;font-size:.87rem;line-height:1.6">${item.d}</p>
+      </div>
+    </div>`).join('')
+  initScrollReveal()
+}
+
+function openLightbox(i){
+  const item=GALLERY[i]
+  document.getElementById('lbContent').innerHTML=`
+    <div style="height:240px;background:${item.c};display:flex;align-items:center;justify-content:center;font-size:7rem;filter:drop-shadow(0 8px 30px rgba(59,170,78,.3))">${item.e}</div>
+    <div style="padding:26px 30px">
+      <div class="tag" style="margin-bottom:10px">${item.cat}</div>
+      <h3 style="font-family:'Barlow Condensed',sans-serif;font-size:1.6rem;font-weight:700;color:#fff;margin-bottom:12px">${item.t}</h3>
+      <p style="color:#9CBFA4;line-height:1.7;margin-bottom:20px">${item.d}</p>
+      <button onclick="closeLightbox()" style="padding:10px 22px;background:none;border:1px solid rgba(59,170,78,.25);border-radius:8px;color:#9CBFA4;font-family:'Barlow Condensed',sans-serif;cursor:pointer;font-size:.9rem">Close ✕</button>
+    </div>`
+  document.getElementById('lightbox').classList.add('show')
+}
+
+function closeLightbox(){
+  document.getElementById('lightbox').classList.remove('show')
+}
+
+document.getElementById('lightbox').addEventListener('click',function(e){if(e.target===this)closeLightbox()})
+
+// ── CONTACT ───────────────────────────────────────────────────────────────
+function submitContact(){
+  document.getElementById('contactForm').innerHTML=`
+    <div style="text-align:center;padding:36px 0">
+      <div style="font-size:4rem;margin-bottom:18px">✅</div>
+      <h3 style="font-family:'Bebas Neue',sans-serif;font-size:2rem;color:#3BAA4E;letter-spacing:2px;margin-bottom:14px">MESSAGE SENT!</h3>
+      <p style="color:#9CBFA4;line-height:1.7;margin-bottom:22px">Thank you for reaching out! Our team will contact you shortly. You can also call us at +91 86054 88777.</p>
+      <button onclick="resetContact()" style="padding:12px 26px;background:none;border:1px solid #3BAA4E;border-radius:8px;color:#3BAA4E;font-family:'Barlow Condensed',sans-serif;cursor:pointer;font-size:.95rem;letter-spacing:2px;text-transform:uppercase">Send Another</button>
+    </div>`
+}
+
+function resetContact(){
+  location.reload()
+}
+
+// ── NAVIGATION ────────────────────────────────────────────────────────────
+function showPage(id){
+  document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'))
+  document.getElementById('page-'+id).classList.add('active')
+  document.querySelectorAll('.nav-links a').forEach(a=>{
+    a.classList.remove('active')
+    if(a.id==='nav-'+id) a.classList.add('active')
+  })
+  window.scrollTo(0,0)
+  setTimeout(()=>initScrollReveal(),100)
+  if(id==='home') startTesti()
+  else clearInterval(testiTimer)
+}
+
+function toggleMob(){
+  document.getElementById('mobMenu').classList.toggle('open')
+}
+function closeMob(){
+  document.getElementById('mobMenu').classList.remove('open')
+}
+
+// ── FLOAT CTA ─────────────────────────────────────────────────────────────
+function toggleFloat(){
+  floatOpen=!floatOpen
+  const sub=document.getElementById('floatSub')
+  const btn=document.getElementById('floatToggle')
+  sub.classList.toggle('open',floatOpen)
+  btn.style.transform=floatOpen?'rotate(45deg)':'none'
+}
+
+// ── SCROLL ────────────────────────────────────────────────────────────────
+function initScroll(){
+  window.addEventListener('scroll',()=>{
+    const nav=document.getElementById('navbar')
+    nav.classList.toggle('scrolled',window.scrollY>50)
+    const pct=(window.scrollY/(document.body.scrollHeight-window.innerHeight))*100
+    document.getElementById('prog').style.width=Math.min(pct||0,100)+'%'
+    document.getElementById('floatCta').classList.toggle('show',window.scrollY>300)
+    initScrollReveal()
+  },{passive:true})
+}
+
+function initScrollReveal(){
+  const obs=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('vis')}),{threshold:.1})
+  document.querySelectorAll('.sr:not(.vis),.sr-r:not(.vis)').forEach(el=>obs.observe(el))
+}
+
+// ── COUNTERS ──────────────────────────────────────────────────────────────
+function initCounters(){
+  const obs=new IntersectionObserver(es=>es.forEach(e=>{
+    if(!e.isIntersecting) return
+    const el=e.target
+    const target=parseInt(el.dataset.target)
+    const suffix=el.dataset.suffix||''
+    const dur=2000,start=Date.now()
+    const tick=()=>{
+      const p=Math.min((Date.now()-start)/dur,1)
+      const ease=1-Math.pow(1-p,3)
+      el.textContent=Math.floor(ease*target).toLocaleString()+suffix
+      if(p<1) requestAnimationFrame(tick)
+      else el.textContent=target.toLocaleString()+suffix
+    }
+    tick()
+    obs.unobserve(el)
+  }),{threshold:.5})
+  document.querySelectorAll('.stat-num[data-target]').forEach(el=>obs.observe(el))
+}
+
+// ── PARTICLES ─────────────────────────────────────────────────────────────
+function initParticles(){
+  const canvas=document.getElementById('heroCanvas')
+  if(!canvas) return
+  const ctx=canvas.getContext('2d')
+  let id,pts=[]
+  const resize=()=>{
+    canvas.width=canvas.offsetWidth
+    canvas.height=canvas.offsetHeight
+  }
+  resize()
+  window.addEventListener('resize',resize)
+  for(let i=0;i<90;i++) pts.push({x:Math.random()*canvas.width,y:Math.random()*canvas.height,dx:(Math.random()-.5)*.45,dy:(Math.random()-.5)*.45,r:Math.random()*1.4+.3,o:Math.random()*.45+.1})
+  const draw=()=>{
+    ctx.clearRect(0,0,canvas.width,canvas.height)
+    pts.forEach(p=>{
+      p.x+=p.dx;p.y+=p.dy
+      if(p.x<0)p.x=canvas.width;if(p.x>canvas.width)p.x=0
+      if(p.y<0)p.y=canvas.height;if(p.y>canvas.height)p.y=0
+      ctx.beginPath();ctx.arc(p.x,p.y,p.r,0,Math.PI*2)
+      ctx.fillStyle=`rgba(59,170,78,${p.o})`;ctx.fill()
+    })
+    for(let i=0;i<pts.length;i++) for(let j=i+1;j<pts.length;j++){
+      const dx=pts[i].x-pts[j].x,dy=pts[i].y-pts[j].y
+      const dist=Math.sqrt(dx*dx+dy*dy)
+      if(dist<110){ctx.beginPath();ctx.strokeStyle=`rgba(59,170,78,${.09*(1-dist/110)})`;ctx.lineWidth=.6;ctx.moveTo(pts[i].x,pts[i].y);ctx.lineTo(pts[j].x,pts[j].y);ctx.stroke()}
+    }
+    id=requestAnimationFrame(draw)
+  }
+  draw()
+}
+
+// ── START ─────────────────────────────────────────────────────────────────
+document.addEventListener('DOMContentLoaded',()=>{
+  init()
+  setTimeout(initScrollReveal,200)
+})
+</script>
+</body>
+</html>
